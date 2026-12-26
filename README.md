@@ -4,7 +4,7 @@ Expense tracker is a simple and modern local expense tracker built using **HTML,
 
 It helps you manage your daily expenses, track your budget, view spending breakdowns, and keep your expense data stored locally on your computer.
 
----
+--- 
 
 ## ✨ Features
 
